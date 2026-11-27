@@ -111,6 +111,10 @@ This file is the canonical task register. Task IDs are permanent: C01-T01 means 
 - C16-T02 — Define isolation, reset and snapshot requirements.
 - C16-T03 — Add instrumentation and reproducibility records.
 - C16-T04 — Validate remediation and regression checks.
+- C16-T05 — Design a dedicated Linux terminal/runtime with isolation, resource limits, audit logs and recovery.
+- C16-T06 — Define tool discovery, documentation review, installation, dependency management and integrity checks.
+- C16-T07 — Design autonomous creation of original tools: specification, coding, build, isolated tests, debugging, documentation, versioning and rollback.
+- C16-T08 — Validate that tools cannot cross lab boundaries or run against real targets without the existing authorization and per-run approval gates.
 
 ## Chapter 17 — Measured learning
 - C17-T01 — Define benchmark datasets and expected outcomes.
