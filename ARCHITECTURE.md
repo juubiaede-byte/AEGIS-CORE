@@ -10,11 +10,12 @@ This is an initial design document, not a claim that these components have been 
 5. **Specialist roles** — WEB, API, NETWORK, REVERSE, THREAT, DEFENSE, RESEARCH and AUDIT.
 6. **Knowledge and memory** — stores sources, hypotheses, experiments, findings, confidence and history.
 7. **Research collector** — gathers public advisories, documentation and authorized program information.
-8. **Isolated lab** — runs experiments against deliberately vulnerable or user-controlled targets.
-9. **Scope and authorization manager** — validates exact target scope, permitted methods, dates, exclusions and rate limits before active tests.
-10. **Resource manager** — enforces free-tier quotas, queues, caching and stop-on-quota-exhaustion behavior.
-11. **Reporting layer** — produces reproducible findings, limitations and remediation guidance.
-12. **Optional notifications** — Telegram integration only after separate design and user approval.
+8. **Linux execution environment and tool workshop** — provides an isolated Linux terminal for research; discovers, installs and configures existing tools; and allows AEGIS to design, build, test, debug, document and version original tools and scripts. It must enforce resource limits, audit logs, isolation and rollback.
+9. **Isolated lab** — runs experiments against deliberately vulnerable or user-controlled targets.
+10. **Scope and authorization manager** — validates exact target scope, permitted methods, dates, exclusions and rate limits before active tests.
+11. **Resource manager** — enforces free-tier quotas, queues, caching and stop-on-quota-exhaustion behavior.
+12. **Reporting layer** — produces reproducible findings, limitations and remediation guidance.
+13. **Optional notifications** — Telegram integration only after separate design and user approval.
 
 ## Trust boundaries
 - Public internet and third-party sources are untrusted inputs.
@@ -44,3 +45,7 @@ This is an initial design document, not a claim that these components have been 
 
 ## Decisions still open
 Technology stack, storage, deployment, provider list, model choices, and exact user interface remain unselected until Chapter 03 and Chapter 04 are completed.
+
+
+## Linux execution and tool-development boundary
+The Linux runtime is a controlled research workspace, not unrestricted access to the host phone or external systems. AEGIS may create and manage its own tools inside the workspace. Each generated tool must have a recorded purpose, source, dependencies, version, tests, permissions and known limitations. It must pass isolated tests before being marked usable; failed builds and experiments must be recoverable. Installing or creating a tool never authorizes its use against a real target. The scope and authorization manager remains the only route for permitted real-world testing.
