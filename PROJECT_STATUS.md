@@ -30,10 +30,11 @@
 - One private human user: the owner (DEC-009).
 - Four core missions: discover, investigate, experiment safely in isolated labs, learn from documented results.
 - Every confirmed finding must have a detailed plain-language report, a technical annex for the site's/platform's security team, and a professional copy-ready disclosure message that does not misrepresent the user's expertise (DEC-010).
+- Lab-to-real transition: lab findings are labelled as lab evidence/hypotheses. A "Test réel" action stays disabled until valid authorization for the exact target and test activity is recorded and checked; the owner must approve each specific run. Scope, expiry, exclusions, limits and stop conditions are enforced (DEC-011).
 
 ## Exact resume point
 - C01-T01 — Finalize and validate the mission, personal-user definition and primary use cases.
-- Owner-only use is accepted (DEC-009); reporting requirements are accepted (DEC-010).
+- Owner-only use (DEC-009), reporting requirements (DEC-010) and the controlled lab-to-real validation workflow (DEC-011) are accepted.
 - Do not begin C01-T02 until C01-T01 is complete and its acceptance is recorded.
 
 ## Anti-loop procedure
