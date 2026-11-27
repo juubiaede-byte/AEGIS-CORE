@@ -1,0 +1,35 @@
+# AEGIS — Decision Register
+
+Decisions are append-only in spirit: do not silently rewrite history. If a decision changes, add a new entry that supersedes the earlier one and explain why.
+
+## DEC-001 — Independent project
+**Status:** Accepted  
+AEGIS is a separate project. It must not modify or reuse CRYPTO INTELLIGENCE / Conan code, services, keys, databases or repository.
+
+## DEC-002 — Public repository
+**Status:** Accepted  
+The repository juubiaede-byte/AEGIS-CORE remains public at the user's request. Never commit secrets, credentials, private evidence or personal data.
+
+## DEC-003 — Zero-budget constraint
+**Status:** Accepted  
+Project design must target 0 DA, with no paid services, subscriptions, payment cards, forced upgrades or automatic billing. Free-tier quotas and terms must be checked and respected.
+
+## DEC-004 — Research freedom in isolated labs; authorization on real systems
+**Status:** Accepted  
+AEGIS may study offensive and defensive techniques broadly and experiment in isolated labs. Active tests on real systems require explicit authorization and compliance with exact scope and program rules. No unauthorized intrusion, destructive testing, or data theft/extraction.
+
+## DEC-005 — Traceable task tracking and anti-loop process
+**Status:** Accepted  
+Use permanent task IDs, explicit statuses, dependencies, acceptance criteria, evidence and commit references. Read project state before each session. Do not repeat validated work without reason. After two failed attempts using the same approach, stop and diagnose.
+
+## DEC-006 — No destructive changes without approval
+**Status:** Accepted  
+Do not delete, replace or rewrite existing code or documents without explicit user approval. Preserve README.md.
+
+## DEC-007 — Specialist roles before multiple model instances
+**Status:** Proposed baseline  
+Start with specialist roles coordinated by a central brain. Do not multiply separate model calls unless justified by quality and free quota availability.
+
+## DEC-008 — Implementation starts after foundations
+**Status:** Accepted  
+Complete and validate foundational requirements and architecture before application implementation. Follow the 20-chapter roadmap in order.
