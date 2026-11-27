@@ -2,6 +2,14 @@
 
 All notable repository changes are recorded here, newest first.
 
+## 2026-11-27 — External AI interoperability requirement recorded
+- Added DEC-013: AEGIS may consult compatible external AI assistants when it reaches a research limit.
+- Added tasks for a common agent message format and external provider adapters.
+- Required truthful agent identity, official permitted access, minimal context sharing, response provenance and independent validation.
+- Explicitly excluded impersonation, forged credentials and bypassing provider authentication, safeguards or usage policies.
+- Preserved the zero-budget constraint; paid-only providers are not part of the baseline.
+- No application code has been implemented.
+
 ## 2026-11-27 — Screenshot-based authorization evidence accepted
 - Added DEC-012: the user can submit a screenshot of their conversation with the target organization's security team instead of forwarding an email or preparing a formal document.
 - The "Test réel" action appears after a lab finding; selecting it opens the evidence-review step.
