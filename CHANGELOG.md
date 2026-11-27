@@ -1,3 +1,9 @@
+## 2026-11-27 — Autonomous Linux and tool creation requirement recorded
+- Added DEC-014: AEGIS should operate an isolated Linux terminal, discover and install existing tools, and create original tools when needed.
+- Added Chapter 16 tasks for runtime isolation, tool lifecycle, autonomous tool development and authorization-boundary validation.
+- Updated the initial architecture and project status; no application code was implemented.
+- Real-target authorization gates and the zero-budget constraint remain unchanged.
+
 # AEGIS — Changelog
 
 All notable repository changes are recorded here, newest first.
