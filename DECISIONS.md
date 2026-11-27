@@ -33,3 +33,7 @@ Start with specialist roles coordinated by a central brain. Do not multiply sepa
 ## DEC-008 — Implementation starts after foundations
 **Status:** Accepted  
 Complete and validate foundational requirements and architecture before application implementation. Follow the 20-chapter roadmap in order.
+
+## DEC-009 — AEGIS is exclusively personal
+**Status:** Accepted  
+AEGIS is for the user's personal use only. The initial and planned product has one human user: the owner. No public access, registration, invitations, additional researcher accounts or multi-user/team functionality are planned. ChatGPT is an external development and assistance partner, not an application account or autonomous user. Any future change requires the user's explicit decision.
