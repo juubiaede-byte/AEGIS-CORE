@@ -12,9 +12,9 @@ This file is the canonical task register. Task IDs are permanent: C01-T01 means 
 - Status and blocker, if any
 
 ## Chapter 01 — Cahier des charges
-- C01-T01 — Define mission, users and primary use cases. **Status: En cours.** Owner-only use is accepted (DEC-009). Four core missions are accepted: discover, investigate, experiment safely in isolated labs, and learn from documented results. Detailed non-technical reports, a technical annex and a truthful copy-ready disclosure message are required (DEC-010). Final validation of the complete mission/use-case wording remains pending.
+- C01-T01 — Define mission, users and primary use cases. **Status: En cours.** Owner-only use is accepted (DEC-009). Four core missions are accepted: discover, investigate, experiment safely in isolated labs, and learn from documented results. Detailed non-technical reports, a technical annex and a truthful copy-ready disclosure message are required (DEC-010). Lab-to-real transition with recorded authorization, exact scope validation and per-run approval is required (DEC-011). Final validation of the complete mission/use-case wording remains pending.
 - C01-T02 — Define functional requirements and measurable success criteria. **Status: À faire.**
-- C01-T03 — Define exclusions, safety boundaries and authorization policy. **Status: À faire.**
+- C01-T03 — Define exclusions, safety boundaries and authorization policy. **Status: À faire.** Must include the disabled-by-default real-test gate, proof/record of authorization, target and action scope, expiry, exclusions, rate limits and explicit approval for each run.
 - C01-T04 — Review and validate the requirements with the user. **Status: À faire.**
 
 ## Chapter 02 — Architecture générale
