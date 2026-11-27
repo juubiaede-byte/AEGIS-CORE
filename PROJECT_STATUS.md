@@ -7,6 +7,7 @@
 - Research and experiments may be technically broad inside isolated labs.
 - Active tests against real systems require explicit authorization and must follow the exact Bug Bounty / VDP scope and rules.
 - Do not delete or replace existing code or documents without explicit approval.
+- AEGIS is exclusively personal: one human user, the owner. No other accounts, invitations, public users or team features. ChatGPT assists with development but is not an application account.
 
 ## Status legend
 - À faire
@@ -17,17 +18,18 @@
 
 ## Initial repository state
 - Existing file preserved: README.md
-- AEGIS project documentation: initialization in progress
-- Application code: not started
+- Project-control documents created and verified on main.
+- Application code: not started.
 - No task is considered validated without recorded evidence and a successful check.
 
 ## Roadmap progress
-All chapters C01–C20: À faire.
+- Chapter 01 — Cahier des charges: En cours.
+- Chapters C02–C20: À faire.
 
 ## Exact resume point
-1. Create and verify the six project-control documents.
-2. Review the roadmap and task register with the user.
-3. Start Chapter 01 only after the roadmap and tracking method are confirmed.
+- C01-T01 — Finalize and validate the mission, personal-user definition and primary use cases.
+- The single-user / private-use decision is accepted and recorded as DEC-009.
+- Do not begin C01-T02 until C01-T01 is complete and its acceptance is recorded.
 
 ## Anti-loop procedure
 At the start of each work session:
@@ -39,4 +41,4 @@ At the start of each work session:
 6. At the end, update this file with the exact next task.
 
 ## Current blocker
-GitHub write access from the connected ChatGPT integration previously returned HTTP 403. Do not claim a file was created unless a successful commit is returned and the repository is checked again.
+None recorded. GitHub write access is currently working; verify each commit and repository state before reporting a change as complete.
