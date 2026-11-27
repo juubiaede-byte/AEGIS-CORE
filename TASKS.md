@@ -12,7 +12,7 @@ This file is the canonical task register. Task IDs are permanent: C01-T01 means 
 - Status and blocker, if any
 
 ## Chapter 01 — Cahier des charges
-- C01-T01 — Define mission, users and primary use cases. **Status: En cours.** Owner-only use is accepted (DEC-009). Four core missions are accepted: discover, investigate, experiment safely in isolated labs, and learn from documented results. Detailed non-technical reports, a technical annex and a truthful copy-ready disclosure message are required (DEC-010). Lab-to-real transition uses a screenshot of the security-team conversation as the preferred authorization-evidence submission method (DEC-012), followed by scope review and per-run approval. The screenshot is assessed rather than automatically trusted. Final validation of the complete mission/use-case wording remains pending.
+- C01-T01 — Define mission, users and primary use cases. **Status: En cours.** Owner-only use is accepted (DEC-009). Four core missions are accepted: discover, investigate, experiment safely in isolated labs, and learn from documented results. Detailed non-technical reports, a technical annex and a truthful copy-ready disclosure message are required (DEC-010). Lab-to-real transition uses a screenshot of the security-team conversation as the preferred authorization-evidence submission method (DEC-012), followed by scope review and per-run approval. The screenshot is assessed rather than automatically trusted. AEGIS must also be designed to consult compatible external AI assistants when it reaches a research limit, using permitted provider access, honest agent identity, minimal context sharing and independent validation of replies (DEC-013). Final validation of the complete mission/use-case wording remains pending.
 - C01-T02 — Define functional requirements and measurable success criteria. **Status: À faire.**
 - C01-T03 — Define exclusions, safety boundaries and authorization policy. **Status: À faire.** Must include the real-test action after a lab finding, screenshot-based submission of security-team authorization evidence, target and action scope, expiry, exclusions, rate limits, uncertainty handling and explicit approval for each run. A screenshot alone is not automatic proof of authenticity.
 - C01-T04 — Review and validate the requirements with the user. **Status: À faire.**
@@ -47,6 +47,8 @@ This file is the canonical task register. Task IDs are permanent: C01-T01 means 
 - C06-T03 — Implement quota accounting, caching and request budgets.
 - C06-T04 — Implement fallback and provider failure handling.
 - C06-T05 — Test with mocked providers before using real keys.
+- C06-T06 — Define an interoperable agent-to-agent message and task format.
+- C06-T07 — Design external-assistant adapters, context minimization, provenance and independent response validation within provider rules and free-tier limits.
 
 ## Chapter 07 — Specialist roles
 - C07-T01 — Define common role contract and output schema.
