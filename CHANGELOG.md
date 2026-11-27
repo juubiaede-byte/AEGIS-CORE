@@ -2,11 +2,13 @@
 
 All notable repository changes are recorded here, newest first.
 
-## 2026-11-27 — Real-world validation gate specified
-- Added the controlled transition from isolated lab findings to real-world validation (DEC-011).
-- Real tests remain disabled until authorization for the exact target and activity is recorded and checked.
-- Required explicit owner approval for each run, with scope, expiry, exclusions, limits and stop conditions.
-- Updated task register and project status; C01-T01 remains in progress.
+## 2026-11-27 — Screenshot-based authorization evidence accepted
+- Added DEC-012: the user can submit a screenshot of their conversation with the target organization's security team instead of forwarding an email or preparing a formal document.
+- The "Test réel" action appears after a lab finding; selecting it opens the evidence-review step.
+- A screenshot is assessed for target, permitted activity, exclusions and validity; it is not automatically treated as authenticated proof.
+- Unclear permission or scope blocks intrusive testing pending clarification or reliable confirmation.
+- Recorded that AEGIS verifies and documents findings but does not repair the target.
+- Updated the task register and project status. C01-T01 remains in progress.
 - No application code has been implemented.
 
 ## 2026-11-27 — Chapter 01 requirements refined
