@@ -26,16 +26,21 @@
 - Chapter 01 — Cahier des charges: En cours.
 - Chapters C02–C20: À faire.
 
+## Accepted Chapter 01 requirements so far
+- One private human user: the owner (DEC-009).
+- Four core missions: discover, investigate, experiment safely in isolated labs, learn from documented results.
+- Every confirmed finding must have a detailed plain-language report, a technical annex for the site's/platform's security team, and a professional copy-ready disclosure message that does not misrepresent the user's expertise (DEC-010).
+
 ## Exact resume point
 - C01-T01 — Finalize and validate the mission, personal-user definition and primary use cases.
-- The single-user / private-use decision is accepted and recorded as DEC-009.
+- Owner-only use is accepted (DEC-009); reporting requirements are accepted (DEC-010).
 - Do not begin C01-T02 until C01-T01 is complete and its acceptance is recorded.
 
 ## Anti-loop procedure
 At the start of each work session:
 1. Read PROJECT_STATUS.md, TASKS.md, ROADMAP.md, DECISIONS.md, and the latest CHANGELOG.md entries.
 2. Inspect the repository and recent commits before editing.
-3. Resume from the first unfinished task ID; do not repeat validated tasks without a documented reason.
+3. Resume from the first unfinished task ID; do not repeat validated work without a documented reason.
 4. After two failed attempts, stop repeating the same approach and diagnose the cause.
 5. For each task, record files changed, tests, evidence, commit, and status.
 6. At the end, update this file with the exact next task.
