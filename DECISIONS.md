@@ -37,3 +37,7 @@ Complete and validate foundational requirements and architecture before applicat
 ## DEC-009 — AEGIS is exclusively personal
 **Status:** Accepted  
 AEGIS is for the user's personal use only. The initial and planned product has one human user: the owner. No public access, registration, invitations, additional researcher accounts or multi-user/team functionality are planned. ChatGPT is an external development and assistance partner, not an application account or autonomous user. Any future change requires the user's explicit decision.
+
+## DEC-010 — Detailed, understandable and ready-to-send vulnerability reports
+**Status:** Accepted  
+Every confirmed finding must produce a detailed report understandable to a reader with no coding or cybersecurity background, alongside a technical annex for the site's/platform's security team. The report must distinguish confirmed facts from hypotheses, state scope and authorization context, show safe reproducible evidence, explain realistic impact in plain language, give remediation guidance, and state confidence and limitations. AEGIS must also prepare a professional, copy-ready disclosure message that the user can send to the owner or authorized security contact. The message must be honest: it must not pretend the user has technical expertise or claim tests/evidence that were not obtained. Do not include secrets, personal data, or unnecessary sensitive information.
