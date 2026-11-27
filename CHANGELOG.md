@@ -2,6 +2,13 @@
 
 All notable repository changes are recorded here, newest first.
 
+## 2026-11-27 — Real-world validation gate specified
+- Added the controlled transition from isolated lab findings to real-world validation (DEC-011).
+- Real tests remain disabled until authorization for the exact target and activity is recorded and checked.
+- Required explicit owner approval for each run, with scope, expiry, exclusions, limits and stop conditions.
+- Updated task register and project status; C01-T01 remains in progress.
+- No application code has been implemented.
+
 ## 2026-11-27 — Chapter 01 requirements refined
 - Recorded the owner's decision that AEGIS is exclusively personal and single-user (DEC-009).
 - Recorded the four accepted core missions: discover, investigate, experiment in isolated labs, and learn.
